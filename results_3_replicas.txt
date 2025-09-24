@@ -1,0 +1,43 @@
+This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking localhost (be patient)
+
+
+Server Software:        nginx/1.29.1
+Server Hostname:        localhost
+Server Port:            80
+
+Document Path:          /api/data
+Document Length:        87 bytes
+
+Concurrency Level:      10
+Time taken for tests:   13.400 seconds
+Complete requests:      1000
+Failed requests:        240
+   (Connect: 0, Receive: 0, Length: 240, Exceptions: 0)
+Total transferred:      235734 bytes
+HTML transferred:       86734 bytes
+Requests per second:    74.63 [#/sec] (mean)
+Time per request:       133.999 [ms] (mean)
+Time per request:       13.400 [ms] (mean, across all concurrent requests)
+Transfer rate:          17.18 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1   0.6      1       5
+Processing:   106  131  24.4    124     298
+Waiting:      106  131  24.2    124     298
+Total:        107  132  24.4    125     299
+
+Percentage of the requests served within a certain time (ms)
+  50%    125
+  66%    133
+  75%    139
+  80%    146
+  90%    161
+  95%    181
+  98%    204
+  99%    238
+ 100%    299 (longest request)
